@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册删 herdr-core，所有项目显示文字加 xhqing/ 前缀，2026-12-04）
+
+- **为什么改**：用户指出 herdr-core（`github.com/herdrdev/herdr-core`）是第三方仓库、不是我们的项目，不该出现在名册里；同时要求名册中所有项目显示文字带 handle，写法统一为 `xhqing/[项目名]`，从显示上一眼可辨归属。
+- **改了什么**：双语 `README.md` / `README_cn.md` 名册里删掉 herdr-core 条目；39 个 xhqing 项目链接的显示文字由裸项目名改为 `xhqing/项目名`（Agent 项目列 + 子项目列全部覆盖，链接 URL 不变）。全局注册表同步删掉 herdr-core 行。
+- **影响**：仅名册显示文字与条目，不涉及版本号或代码。
+
 ### 变更（名册删除 android-cmux 与 Herdr 手机端 app，2026-12-04）
 
 - **为什么改**：用户 2026-12-04 决定注销 `xhqing/android-cmux`（cmux 的 Android 客户端）、不再维护；上一轮误把第三方产品 Herdr 官方手机端 app 当作自家子项目登记进名册，用户纠正后删除——名册只列本团队拥有 / 维护的项目。

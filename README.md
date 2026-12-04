@@ -33,91 +33,91 @@ An OPC (one-person company): I personally run the whole agent organization — e
     <th>Subprojects (🌐 public · 🔒 private)</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/dev-agent">dev-agent</a><br/>Full-stack Engineer</td>
+    <td><a href="https://github.com/xhqing/dev-agent">xhqing/dev-agent</a><br/>Full-stack Engineer</td>
     <td>🗺️ <b>Atlas</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/ghostty-launcher">ghostty-launcher</a> — one-click Ghostty terminal summon from the VSCode status bar (zero-dependency extension, macOS)<br/>🌐 <a href="https://github.com/xhqing/codef">codef</a> — CLI that opens VSCode full-screen with the target window on top (bash + osascript, macOS only)<br/>🌐 <a href="https://github.com/xhqing/pi-harness">pi-harness</a> — independent fork of the Pi agent harness: coding-agent CLI, agent runtime, unified multi-provider LLM API, TUI components (TypeScript monorepo)<br/>🌐 <a href="https://github.com/xhqing/ghostty">ghostty</a> — independent fork of the Ghostty terminal: v1.3.1 baseline + clipboard-image-paste patch, cloud-built via GitHub Actions<br/>🌐 <a href="https://github.com/xhqing/cmux">cmux</a> — independent fork of the cmux terminal (Ghostty-based macOS terminal for AI coding agents): upstream release tag as the baseline plus our own close-confirmation behaviour, kept in sync with upstream tags<br/>🌐 <a href="https://github.com/xhqing/turn-diff">turn-diff</a> — per-turn git diff for pi: records a baseline each turn, reports what that turn changed (`/turn-diff` in a session, `turn-diff` in a terminal), pure git<br/>🌐 <a href="https://github.com/xhqing/mp4-player">mp4-player</a> — VSCode video player: plays videos with audio in an editor tab; bundled ffmpeg WebAssembly for decoding &amp; conversion<br/>🌐 <a href="https://github.com/xhqing/XPilot">XPilot</a> — Xray-core proxy-node manager CLI (Python)<br/>🌐 <a href="https://github.com/herdrdev/herdr-core">herdr-core</a> — persistent terminal runtime for coding agents (hc): attach/detach, cross-machine access and agent orchestration</td>
+    <td>🌐 <a href="https://github.com/xhqing/ghostty-launcher">xhqing/ghostty-launcher</a> — one-click Ghostty terminal summon from the VSCode status bar (zero-dependency extension, macOS)<br/>🌐 <a href="https://github.com/xhqing/codef">xhqing/codef</a> — CLI that opens VSCode full-screen with the target window on top (bash + osascript, macOS only)<br/>🌐 <a href="https://github.com/xhqing/pi-harness">xhqing/pi-harness</a> — independent fork of the Pi agent harness: coding-agent CLI, agent runtime, unified multi-provider LLM API, TUI components (TypeScript monorepo)<br/>🌐 <a href="https://github.com/xhqing/ghostty">xhqing/ghostty</a> — independent fork of the Ghostty terminal: v1.3.1 baseline + clipboard-image-paste patch, cloud-built via GitHub Actions<br/>🌐 <a href="https://github.com/xhqing/cmux">xhqing/cmux</a> — independent fork of the cmux terminal (Ghostty-based macOS terminal for AI coding agents): upstream release tag as the baseline plus our own close-confirmation behaviour, kept in sync with upstream tags<br/>🌐 <a href="https://github.com/xhqing/turn-diff">xhqing/turn-diff</a> — per-turn git diff for pi: records a baseline each turn, reports what that turn changed (`/turn-diff` in a session, `turn-diff` in a terminal), pure git<br/>🌐 <a href="https://github.com/xhqing/mp4-player">xhqing/mp4-player</a> — VSCode video player: plays videos with audio in an editor tab; bundled ffmpeg WebAssembly for decoding &amp; conversion<br/>🌐 <a href="https://github.com/xhqing/XPilot">xhqing/XPilot</a> — Xray-core proxy-node manager CLI (Python)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/quant-agent">quant-agent</a><br/>Quant Strategist</td>
+    <td><a href="https://github.com/xhqing/quant-agent">xhqing/quant-agent</a><br/>Quant Strategist</td>
     <td>📐 <b>Mark</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/Intraday">Intraday</a> — intraday-scale strategy research: order-flow (mbo) features, minute-level ML signals, walk-forward validation, execution-basis simulation<br/>🌐 <a href="https://github.com/xhqing/Swing">Swing</a> — day-K trend-following for US large caps, fully documented and backtest-validated on 20 years of data<br/>🌐 <a href="https://github.com/xhqing/gridtrader">gridtrader</a> — grid-trading strategy development &amp; backtesting tool (Python / backtrader)<br/>🔒 <a href="https://github.com/xhqing/NewsScoreStudy">NewsScoreStudy</a><br/>🔒 <a href="https://github.com/xhqing/hyperliquid-research-trial">hyperliquid-research-trial</a><br/>🔒 <a href="https://github.com/xhqing/market-data-backup">market-data-backup</a></td>
+    <td>🌐 <a href="https://github.com/xhqing/Intraday">xhqing/Intraday</a> — intraday-scale strategy research: order-flow (mbo) features, minute-level ML signals, walk-forward validation, execution-basis simulation<br/>🌐 <a href="https://github.com/xhqing/Swing">xhqing/Swing</a> — day-K trend-following for US large caps, fully documented and backtest-validated on 20 years of data<br/>🌐 <a href="https://github.com/xhqing/gridtrader">xhqing/gridtrader</a> — grid-trading strategy development &amp; backtesting tool (Python / backtrader)<br/>🔒 <a href="https://github.com/xhqing/NewsScoreStudy">xhqing/NewsScoreStudy</a><br/>🔒 <a href="https://github.com/xhqing/hyperliquid-research-trial">xhqing/hyperliquid-research-trial</a><br/>🔒 <a href="https://github.com/xhqing/market-data-backup">xhqing/market-data-backup</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/assistant-agent">assistant-agent</a><br/>Executive Assistant</td>
+    <td><a href="https://github.com/xhqing/assistant-agent">xhqing/assistant-agent</a><br/>Executive Assistant</td>
     <td>👩‍💼 <b>Kit</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/xhqing">xhqing</a> — this profile repository<br/>🌐 <a href="https://github.com/xhqing/vscode-copy-anywhere">vscode-copy-anywhere</a> — macOS background helper: files copied in the VSCode explorer can be pasted into Finder / WeChat / any app (converts VSCode's private clipboard format to the system one)<br/>🌐 <a href="https://github.com/xhqing/ark-key-pool">ark-key-pool</a> — pi extension that keeps a pool of Volcano Ark (Agent Plan) API keys and switches to the next one automatically when quota or validity runs out (cooldown shared across processes)<br/>🌐 <a href="https://github.com/xhqing/macmini-tmux">macmini-tmux</a> — one command to reach tmux on the Mac mini: session names are numbered automatically, reconnect by name, or attach to the most recent session<br/>🌐 <a href="https://github.com/xhqing/agents-infra">agents-infra</a> — the open-source distribution of the infrastructure every agent runs on: its `pi/agent/` directory mirrors the global `~/.pi/agent/` (rules, skills, extensions, scripts, docs) byte for byte, published one-way from the authoring MacBook (name history: CapabilityManagerAgent → TeamToolkit on 2026-11-05 → agents-infra on 2026-11-11); its `apps/` directory mirrors the configs of the terminal apps the agents themselves run in (ghostty, cmux) — the live files under `~/.config` are authoritative, and one publish script refreshes the mirror</td>
+    <td>🌐 <a href="https://github.com/xhqing/xhqing">xhqing/xhqing</a> — this profile repository<br/>🌐 <a href="https://github.com/xhqing/vscode-copy-anywhere">xhqing/vscode-copy-anywhere</a> — macOS background helper: files copied in the VSCode explorer can be pasted into Finder / WeChat / any app (converts VSCode's private clipboard format to the system one)<br/>🌐 <a href="https://github.com/xhqing/ark-key-pool">xhqing/ark-key-pool</a> — pi extension that keeps a pool of Volcano Ark (Agent Plan) API keys and switches to the next one automatically when quota or validity runs out (cooldown shared across processes)<br/>🌐 <a href="https://github.com/xhqing/macmini-tmux">xhqing/macmini-tmux</a> — one command to reach tmux on the Mac mini: session names are numbered automatically, reconnect by name, or attach to the most recent session<br/>🌐 <a href="https://github.com/xhqing/agents-infra">xhqing/agents-infra</a> — the open-source distribution of the infrastructure every agent runs on: its `pi/agent/` directory mirrors the global `~/.pi/agent/` (rules, skills, extensions, scripts, docs) byte for byte, published one-way from the authoring MacBook (name history: CapabilityManagerAgent → TeamToolkit on 2026-11-05 → agents-infra on 2026-11-11); its `apps/` directory mirrors the configs of the terminal apps the agents themselves run in (ghostty, cmux) — the live files under `~/.config` are authoritative, and one publish script refreshes the mirror</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/social-agent">social-agent</a><br/>Social Media Manager</td>
+    <td><a href="https://github.com/xhqing/social-agent">xhqing/social-agent</a><br/>Social Media Manager</td>
     <td>🥂 <b>Gatsby</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/blog">blog</a> — personal blog "藏经阁", a docsify site published at xhqing.github.io/blog; articles sync automatically from the social-agent article folder, drafts included</td>
+    <td>🌐 <a href="https://github.com/xhqing/blog">xhqing/blog</a> — personal blog "藏经阁", a docsify site published at xhqing.github.io/blog; articles sync automatically from the social-agent article folder, drafts included</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/trading-agent">trading-agent</a><br/>Day Trader</td>
+    <td><a href="https://github.com/xhqing/trading-agent">xhqing/trading-agent</a><br/>Day Trader</td>
     <td>📈 <b>Victor</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/TradingProofs">TradingProofs</a> — machine-checked Lean 4 + Mathlib proofs for fixed-fraction trading math (compounding growth, strong law, Kelly optimal f*)</td>
+    <td>🌐 <a href="https://github.com/xhqing/TradingProofs">xhqing/TradingProofs</a> — machine-checked Lean 4 + Mathlib proofs for fixed-fraction trading math (compounding growth, strong law, Kelly optimal f*)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/BackendEngineerAgent">BackendEngineerAgent</a><br/>Backend Engineer</td>
+    <td><a href="https://github.com/xhqing/BackendEngineerAgent">xhqing/BackendEngineerAgent</a><br/>Backend Engineer</td>
     <td>🔨 <b>Anvil</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/CC-BRIDGE">CC-BRIDGE</a> — Claude Code upstream bridge framework (Node.js)</td>
+    <td>🌐 <a href="https://github.com/xhqing/CC-BRIDGE">xhqing/CC-BRIDGE</a> — Claude Code upstream bridge framework (Node.js)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/NeuralCoreAgent">NeuralCoreAgent</a><br/>AI Algorithm Engineer</td>
+    <td><a href="https://github.com/xhqing/NeuralCoreAgent">xhqing/NeuralCoreAgent</a><br/>AI Algorithm Engineer</td>
     <td>🧠 <b>Ada</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/AgentCortex">AgentCortex</a> — deep-reasoning engine rules (Infinite / Rapid / Incisive)<br/>🌐 <a href="https://github.com/xhqing/ToolCallingRules">ToolCallingRules</a> — LLM tool-calling ruleset (22 rules / 7 categories) injected into system prompts to cut function-calling argument errors and unsafe retries</td>
+    <td>🌐 <a href="https://github.com/xhqing/AgentCortex">xhqing/AgentCortex</a> — deep-reasoning engine rules (Infinite / Rapid / Incisive)<br/>🌐 <a href="https://github.com/xhqing/ToolCallingRules">xhqing/ToolCallingRules</a> — LLM tool-calling ruleset (22 rules / 7 categories) injected into system prompts to cut function-calling argument errors and unsafe retries</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/apply-agent">apply-agent</a><br/>Apply Optimizer</td>
+    <td><a href="https://github.com/xhqing/apply-agent">xhqing/apply-agent</a><br/>Apply Optimizer</td>
     <td>🎯 <b>Hopkins</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/LegalAgent">LegalAgent</a><br/>Legal Agent</td>
+    <td><a href="https://github.com/xhqing/LegalAgent">xhqing/LegalAgent</a><br/>Legal Agent</td>
     <td>⚖️ <b>Justin</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/ProductStrategistAgent">ProductStrategistAgent</a><br/>Product Strategist</td>
+    <td><a href="https://github.com/xhqing/ProductStrategistAgent">xhqing/ProductStrategistAgent</a><br/>Product Strategist</td>
     <td>🧭 <b>Scout</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/ProductProducerAgent">ProductProducerAgent</a><br/>Producer</td>
+    <td><a href="https://github.com/xhqing/ProductProducerAgent">xhqing/ProductProducerAgent</a><br/>Producer</td>
     <td>🛠️ <b>Wright</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/SiteBuilderAgent">SiteBuilderAgent</a><br/>Site Builder</td>
+    <td><a href="https://github.com/xhqing/SiteBuilderAgent">xhqing/SiteBuilderAgent</a><br/>Site Builder</td>
     <td>🏗️ <b>Mason</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/GrowthMarketerAgent">GrowthMarketerAgent</a><br/>Growth Marketer</td>
+    <td><a href="https://github.com/xhqing/GrowthMarketerAgent">xhqing/GrowthMarketerAgent</a><br/>Growth Marketer</td>
     <td>📣 <b>Buzz</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/DigiVendAgent">DigiVendAgent</a><br/>Sales Ops</td>
+    <td><a href="https://github.com/xhqing/DigiVendAgent">xhqing/DigiVendAgent</a><br/>Sales Ops</td>
     <td>💰 <b>Vendy</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/DataAnalystAgent">DataAnalystAgent</a><br/>Analyst</td>
+    <td><a href="https://github.com/xhqing/DataAnalystAgent">xhqing/DataAnalystAgent</a><br/>Analyst</td>
     <td>📊 <b>Echo</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
