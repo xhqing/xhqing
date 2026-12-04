@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册删除 android-cmux 与 Herdr 手机端 app，2026-12-04）
+
+- **为什么改**：用户 2026-12-04 决定注销 `xhqing/android-cmux`（cmux 的 Android 客户端）、不再维护；上一轮误把第三方产品 Herdr 官方手机端 app 当作自家子项目登记进名册，用户纠正后删除——名册只列本团队拥有 / 维护的项目。
+- **改了什么**：双语 `README.md` / `README_cn.md` 名册里 Atlas 名下删除 `android-cmux` 与 `Herdr mobile app` 两个条目；全局注册表同步删除，退役节只保留 android-cmux 的注销说明。
+- **影响**：仅名册条目删除，不涉及版本号或代码。
+
 ### 变更（名册注销 android-cmux，换成 Herdr 官方手机端 app，2026-12-04）
 
 - **为什么改**：用户 2026-12-04 决定注销 `xhqing/android-cmux`（cmux 的 Android 客户端）、不再维护，改用 Herdr 官方手机端 app；全局注册表子项目映射表已同步，本仓库名册按「同批双语同步」规矩跟进。
