@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册恢复 herdr-core，链接改为我们的 fork，2026-12-04）
+
+- **为什么改**：上一轮把 herdr-core 整个删掉是矫枉过正——用户指出 `xhqing/herdr-core` 是我们自己的仓库（今天 09:25 fork 自 `herdrdev/herdr-core`，由 Atlas 接手），应当登记；问题只在于原条目链接指向第三方 `herdrdev/herdr-core`，改成我们的 fork 即可。
+- **改了什么**：双语 `README.md` / `README_cn.md` 名册 Atlas 子项目里加回 `xhqing/herdr-core`（链接 `https://github.com/xhqing/herdr-core`，显示文字带 handle，注明 fork 自 herdrdev/herdr-core）；全局注册表同步恢复 herdr-core 行，链接指向 fork。
+- **影响**：仅名册条目，不涉及版本号或代码。
+
 ### 变更（名册删 herdr-core，所有项目显示文字加 xhqing/ 前缀，2026-12-04）
 
 - **为什么改**：用户指出 herdr-core（`github.com/herdrdev/herdr-core`）是第三方仓库、不是我们的项目，不该出现在名册里；同时要求名册中所有项目显示文字带 handle，写法统一为 `xhqing/[项目名]`，从显示上一眼可辨归属。
