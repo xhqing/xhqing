@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册注销 android-cmux，换成 Herdr 官方手机端 app，2026-12-04）
+
+- **为什么改**：用户 2026-12-04 决定注销 `xhqing/android-cmux`（cmux 的 Android 客户端）、不再维护，改用 Herdr 官方手机端 app；全局注册表子项目映射表已同步，本仓库名册按「同批双语同步」规矩跟进。
+- **改了什么**：双语 `README.md` / `README_cn.md` 名册里 Atlas 名下 `android-cmux` 条目替换为 `Herdr mobile app`（链接 `https://herdr.dev/mobile/`，注明闭源、App Store / Google Play 上架、经 SSH 连 herdr-core）。
+- **影响**：仅名册条目替换，不涉及版本号或代码。
+
 ### 变更（修正 Kit 项目名残名，2026-11-25）
 
 - **为什么改**：`AGENTS.md`「归谁负责」里的 `Kit（assistant）` 是 2026-11-09 #20 改名时漏下的残名——真实仓库是 `xhqing/assistant-agent`，本页 README 名册也写的是这个名字；名字写错会把人指向一个不存在的项目。
