@@ -23,7 +23,7 @@
 
 这是一家 OPC 一人公司：我亲自管理整个智能体组织——除我之外全员为 AI Agent。
 
-**完整名册**（CEO → 四位直属 + 三个小组 · 15 个专岗 Agent）——成员职称 / 项目仓库、拟人化名称、宿主机与负责的子项目一览：
+**完整名册**（CEO → 三位直属 + 两个小组 · 8 个专岗 Agent）——成员职称 / 项目仓库、拟人化名称、宿主机与负责的子项目一览：
 
 <table>
   <tr>
@@ -80,76 +80,15 @@
     <td>macmini&amp;macbook</td>
     <td>—</td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/LegalAgent">xhqing/LegalAgent</a><br/>法务Agent</td>
-    <td>⚖️ <b>Justin</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/ProductStrategistAgent">xhqing/ProductStrategistAgent</a><br/>选品策略师</td>
-    <td>🧭 <b>Scout</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/ProductProducerAgent">xhqing/ProductProducerAgent</a><br/>数字产品制作人</td>
-    <td>🛠️ <b>Wright</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/SiteBuilderAgent">xhqing/SiteBuilderAgent</a><br/>建站工程师</td>
-    <td>🏗️ <b>Mason</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/GrowthMarketerAgent">xhqing/GrowthMarketerAgent</a><br/>增长营销</td>
-    <td>📣 <b>Buzz</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/DigiVendAgent">xhqing/DigiVendAgent</a><br/>电商运营</td>
-    <td>💰 <b>Vendy</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/DataAnalystAgent">xhqing/DataAnalystAgent</a><br/>数据分析师</td>
-    <td>📊 <b>Echo</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
 </table>
 
-整个团队按涉及领域分为三个小组，另有四位直属用户、不属任何小组：
+整个团队按涉及领域分为两个小组，另有三位直属成员、不属任何小组：
 
 - **👩‍💼 Kit（总经理助理）—— 直属用户，不属任何小组。**用户的第一助理、团队多面手：几乎任何事务都接得住、处理得了——不是某个领域的深度专家，而是什么都会、什么都能管。
-- **🥂 Gatsby（社媒运营官）—— 直属用户，不属任何小组**。运营用户自己的微信社群「AI前沿跨界交流群」：理念、群规、话题日历、复盘由智能体出，用户引导、执行。只做私域社群——公域投放仍归 Buzz。
+- **🥂 Gatsby（社媒运营官）—— 直属用户，不属任何小组**。运营用户自己的微信社群「AI前沿跨界交流群」：理念、群规、话题日历、复盘由智能体出，用户引导、执行。
 - **🎯 Hopkins（投递转化率优化师）—— 直属用户，不属任何小组。**专门负责工作接单全链路：找单找岗、投递材料工程（标书 + 简历 + 打招呼话术）、漏斗追踪（投递 → 回应 → 沟通 / 面试 → 成单 / offer）、报价与薪资测试，让投出去的申请更多转化成单与 offer。
-- **⚖️ Justin（法务Agent）—— 直属用户，不属任何小组，跨组服务全部小组。**负责整个团队所有跟合同和收款相关的事项：合同起草、分期收款设计、尽调、证据链、纠纷应对。
-- **🛍️ 数字产品销售小组** —— 六段流水线（Scout → Wright → Mason → Buzz → Vendy → Echo）把一次性的产出变成持续到手的被动收入，详见下文。
 - **📈 投资与交易小组** —— **Mark** 开发并回测量化策略；**Victor** 是日内交易员。
 - **🧰 基础设施小组** —— **Anvil** 负责后端开发；**Atlas** 负责全栈项目（含代理工具链）及其名下子项目的测试与回归防护网；**Ada** 负责 AI Agent 算法与推理引擎。
-
----
-
-### 🛍️ 数字产品销售小组：产物接力的六段流水线
-
-**自主跑通数字产品全链路变现：选品 → 生产 → 建设 → 引流 → 成交 → 复盘。🔁** *一批不断壮大、各司其职的 AI Agents，其中六个组成这条产物接力的流水线，把一次性的产出变成持续到手的被动收入。*
-
-**接力如何传递** —— 六个 AI Agent 沿流水线交接产物：
-
-1. 🧭 **Scout** 研判热点、市场、竞品与盈利空间 →《机会研判报告》（卖什么、卖给谁、定什么价）→ **Wright**。
-2. 🛠️ **Wright** 据报告做出成品数字产品——Prompt 包、模板、电子书、素材等 → **Mason**。
-3. 🏗️ **Mason** 建成交阵地——独立站、落地页、支付链路，交出可成交的购买链接 → **Buzz**。
-4. 📣 **Buzz** 包装成各渠道引流内容并附带货链接（X · IG · YouTube · 小红书 · 知乎 · B 站等）→ **Vendy**。
-5. 💰 **Vendy** 上架、定价、履约、售后、多平台铺货，完成成交 → 销售数据 → **Echo**。
-6. 📊 **Echo** 复盘归因，沉淀进 playbook → 反馈给流水线中相应环节 · 🔁 形成闭环。
-
-<div align="center"><sub>流水线：① Scout → ② Wright → ③ Mason → ④ Buzz → ⑤ Vendy → ⑥ Echo</sub></div>
 
 ---
 
@@ -157,13 +96,11 @@
 
 有意思的不是名册本身，而是 agent 之间的运转机制：
 
-- **📦 产物交接。** 工作以「定义清晰的交付物」在 agent 之间流转，不是聊天：Scout 的《机会研判报告》喂给 Wright 做产品，Mason 建成的阵地把可售链接交给 Buzz，Vendy 的销售数据进入 Echo 的归因引擎。每个 agent 拥有一份输出契约，流水线就是这些契约的总和。
-- **🧰 共享能力层。** 全员运行所依赖的能力——全局 skills、rules——只存单一权威源，以开源镜像作为分发出口。这项工作原先由一位 agent（Prometheus）承担；2026-11-05 起该角色注销、项目降级为 Kit 名下的普通项目（2026-11-11 更名为 **agents-infra**），镜像改由脚本单向生成并发布。一处修复落地，涟漪扩散到全部 15 个 agent。
+- **🧰 共享能力层。** 全员运行所依赖的能力——全局 skills、rules——只存单一权威源，以开源镜像作为分发出口。这项工作原先由一位 agent（Prometheus）承担；2026-11-05 起该角色注销、项目降级为 Kit 名下的普通项目（2026-11-11 更名为 **agents-infra**），镜像改由脚本单向生成并发布。一处修复落地，涟漪扩散到全部 8 个 agent。
 - **🧠 推理引擎作为基础设施。** 专用的推理引擎规则（Infinite / Rapid / Incisive，由 Ada 维护）加上评测体系，托底每一个 agent 的思考——推理深度被当作共享基础设施对待，而不是各 agent 各自即兴。
 - **🐞 测试与实现分离的质量门禁。** 测试用例的定义权归 **Atlas**（dev-agent）：在子项目 worktree 上、实现开工前写出，Worker 对测试只读、不得改动；合并裁决权仍归 CI——实现方不能为了让代码通过而改动用例，「改 A 坏 B」在合并前被拦下，而不是合并后。这套严格的测试开发分离只在 Atlas 名下需要复杂软件开发的子项目上执行，其它项目不涉及。
-- **⚖️ 合同与收款是一等职能。** Justin 为组织卖出或签署的每一笔交易设计分期收款、交易对手尽调和证据链——组织把法务与收款设计当作工程学科，而不是事后补救。
 
-**数字一览：** 15 个专岗 Agent · 3 个业务小组 · 4 位直属成员 · 6 段销售流水线 · 200+ 公开仓库。
+**数字一览：** 8 个专岗 Agent · 2 个业务小组 · 3 位直属成员 · 200+ 公开仓库。
 
 ---
 

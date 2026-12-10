@@ -23,7 +23,7 @@
 
 An OPC (one-person company): I personally run the whole agent organization — every member except me is an AI Agent.
 
-**The full roster** (CEO → four direct reports + three squads · 15 specialized agents) — every member with their project repo, persona name, host machine, and subprojects:
+**The full roster** (CEO → three direct reports + two squads · 8 specialized agents) — every member with their project repo, persona name, host machine, and subprojects:
 
 <table>
   <tr>
@@ -80,76 +80,15 @@ An OPC (one-person company): I personally run the whole agent organization — e
     <td>macmini&amp;macbook</td>
     <td>—</td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/LegalAgent">xhqing/LegalAgent</a><br/>Legal Agent</td>
-    <td>⚖️ <b>Justin</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/ProductStrategistAgent">xhqing/ProductStrategistAgent</a><br/>Product Strategist</td>
-    <td>🧭 <b>Scout</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/ProductProducerAgent">xhqing/ProductProducerAgent</a><br/>Producer</td>
-    <td>🛠️ <b>Wright</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/SiteBuilderAgent">xhqing/SiteBuilderAgent</a><br/>Site Builder</td>
-    <td>🏗️ <b>Mason</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/GrowthMarketerAgent">xhqing/GrowthMarketerAgent</a><br/>Growth Marketer</td>
-    <td>📣 <b>Buzz</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/DigiVendAgent">xhqing/DigiVendAgent</a><br/>Sales Ops</td>
-    <td>💰 <b>Vendy</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/DataAnalystAgent">xhqing/DataAnalystAgent</a><br/>Analyst</td>
-    <td>📊 <b>Echo</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>—</td>
-  </tr>
 </table>
 
-The team is organized into three squads by domain, with four direct reports outside them all:
+The team is organized into two squads by domain, with three direct reports outside them all:
 
 - **👩‍💼 Kit (Executive Assistant) — direct report, not in any squad.** The owner's first assistant and the team's generalist: picks up and handles almost anything — not a deep specialist in a single domain, but a multi-skilled all-rounder who manages whatever comes along.
-- **🥂 Gatsby (Social Media Manager) — direct report, not in any squad.** Runs the owner's own WeChat community "AI前沿跨界交流群" (an AI-frontier, cross-industry exchange group): ideas, rules, topic calendars and retrospectives come from the agent; the owner guides and executes. Private community only — public-channel marketing stays with Buzz.
+- **🥂 Gatsby (Social Media Manager) — direct report, not in any squad.** Runs the owner's own WeChat community "AI前沿跨界交流群" (an AI-frontier, cross-industry exchange group): ideas, rules, topic calendars and retrospectives come from the agent; the owner guides and executes.
 - **🎯 Hopkins (Apply Optimizer) — direct report, not in any squad.** Owns the full work-intake loop: gig & job hunting, application engineering (proposals & résumés), funnel tracking (application → reply → talk / interview → win / offer), pricing & salary tests — making the applications convert.
-- **⚖️ Justin (Legal Agent) — direct report, not in any squad, serving all squads cross-team.** Owns everything contracts-and-payments across the whole team: contract drafting, staged-payment design, due diligence, evidence chains, dispute response.
-- **🛍️ Digital-product sales squad** — the six-stage pipeline (Scout → Wright → Mason → Buzz → Vendy → Echo) turns one-time work into recurring passive income — see the dedicated section below.
 - **📈 Investing & trading squad** — **Mark** develops and backtests quant strategies; **Victor** is the day trader.
 - **🧰 Infrastructure squad** — **Anvil** handles backend development; **Atlas** handles full-stack projects (including the proxy toolchain) plus the testing and regression safety nets of its own subprojects; **Ada** covers AI Agent algorithms and reasoning engines.
-
----
-
-### 🛍️ Digital-product sales squad: an artifact-relay pipeline
-
-**Running an end-to-end digital-product business: research → produce → build → traffic → sell → analyze. 🔁** *A growing roster of single-purpose AI Agents; six of them form this artifact-relay pipeline, turning one-time work into recurring passive income.*
-
-**How the pipeline hands off** — six AI Agents pass artifacts down the line:
-
-1. 🧭 **Scout** sizes up trends, market, rivals and profit potential → an *Opportunity Report* (what to sell, to whom, at what price) → **Wright**.
-2. 🛠️ **Wright** turns the report into a finished product — Prompt packs, templates, ebooks, assets → **Mason**.
-3. 🏗️ **Mason** builds the storefront — independent site, landing pages, payment integration — and hands off ready-to-sell buy links → **Buzz**.
-4. 📣 **Buzz** repackages it into channel-specific traffic content with buy links (X · IG · YouTube · RedNote · Zhihu · Bilibili, etc.) → **Vendy**.
-5. 💰 **Vendy** lists, prices, fulfills and supports across storefronts, closing the sale → sales data → **Echo**.
-6. 📊 **Echo** attributes results to decisions and folds lessons into a playbook → feeds back to whichever pipeline stage needs it · 🔁 closing the loop.
-
-<div align="center"><sub>Pipeline: ① Scout → ② Wright → ③ Mason → ④ Buzz → ⑤ Vendy → ⑥ Echo</sub></div>
 
 ---
 
@@ -157,13 +96,11 @@ The team is organized into three squads by domain, with four direct reports outs
 
 The interesting part is not the roster — it's the machinery between the agents:
 
-- **📦 Artifact handoff.** Work moves between agents as defined deliverables, not chat: Scout's *Opportunity Report* feeds Wright's product build, Mason's storefront (site, landing page, or payment setup) hands Buzz ready-to-sell links, Vendy's sales data lands in Echo's attribution engine. Each agent owns an output contract; the pipeline is the sum of those contracts.
-- **🧰 Shared capability layer.** The capabilities every agent runs on — global skills and rules — live in a single authoritative source, with an open-source mirror as the distribution channel. This used to be an agent's job (Prometheus); since 2026-11-05 that role is retired and the project is a plain project under Kit — **agents-infra** — whose mirror is generated and published one-way by a script. A fix lands once and ripples to all 15 agents.
+- **🧰 Shared capability layer.** The capabilities every agent runs on — global skills and rules — live in a single authoritative source, with an open-source mirror as the distribution channel. This used to be an agent's job (Prometheus); since 2026-11-05 that role is retired and the project is a plain project under Kit — **agents-infra** — whose mirror is generated and published one-way by a script. A fix lands once and ripples to all 8 agents.
 - **🧠 Reasoning as infrastructure.** Specialized reasoning-engine rules (Infinite / Rapid / Incisive, by Ada) plus an evaluation system sit under every agent's thinking — reasoning depth is treated as shared infrastructure, not per-agent improvisation.
 - **🐞 Quality gates with test/implementation separation.** Test-case definition sits with **Atlas** (dev-agent): cases are written on the subproject worktree before implementation starts, and Workers treat them as read-only; CI still holds the final say — implementers can't bend test cases to fit their code, and "fix A, break B" gets stopped before merge, not after. This strict separation applies only to Atlas's own subprojects that involve complex software work; other projects are out of scope.
-- **⚖️ Contracts & payments as a first-class function.** Justin structures staged payments, due diligence and evidence chains for anything the org sells or signs — the org treats legal/payment design as an engineering discipline, not an afterthought.
 
-**By the numbers:** 15 specialized agents · 3 business squads · 4 direct reports · 6 pipeline stages · 200+ public repositories.
+**By the numbers:** 8 specialized agents · 2 business squads · 3 direct reports · 200+ public repositories.
 
 ---
 

@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册移除销售流水线与 LegalAgent，2026-12-10）
+
+- **为什么改**：用户 2026-12-10 决定把 LegalAgent（Justin）与数字产品销售流水线六个 agent（ProductStrategistAgent / ProductProducerAgent / SiteBuilderAgent / GrowthMarketerAgent / DigiVendAgent / DataAnalystAgent）全部从全局注册表移除，名册按「同批双语同步」规矩跟进。
+- **改了什么**：双语 `README.md` / `README_cn.md` 名册删除上述 7 行；正文随团队结构调整——小组由三个改为两个、直属成员由四位改为三位，删除「数字产品销售小组：产物接力的六段流水线」整节与「产物交接」「合同与收款」两条机制说明，agent 总数由 15 改为 8。
+- **影响**：仅名册与团队介绍，不涉及版本号或代码。
+
 ### 变更（名册新增 hl-review，2026-12-10）
 
 - **为什么改**：Mark（quant-agent）新登记私有子项目 `hl-review`——`hyperliquid-research-trial` 的独立 code-review 副本仓（2026-12-10 由 `hl-mirror` 改名；copy 出来的独立仓库，非镜像、不跟随源仓库同步，冻结的源仓库不受影响），按「名册与注册表同批同步」规矩跟进。
