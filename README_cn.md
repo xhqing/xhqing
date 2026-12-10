@@ -23,7 +23,7 @@
 
 这是一家 OPC 一人公司：我亲自管理整个智能体组织——除我之外全员为 AI Agent。
 
-**完整名册**（CEO → 三位直属 + 两个小组 · 8 个专岗 Agent）——成员职称 / 项目仓库、拟人化名称、宿主机与负责的子项目一览：
+**完整名册**（CEO → 三位直属 + 两个小组 · 6 个专岗 Agent）——成员职称 / 项目仓库、拟人化名称、宿主机与负责的子项目一览：
 
 <table>
   <tr>
@@ -63,18 +63,6 @@
     <td>🌐 <a href="https://github.com/xhqing/TradingProofs">xhqing/TradingProofs</a> —— 交易数学的 Lean 4 + Mathlib 机器可验证证明（固定比例下注的累计增长率 / 强数定律 / 凯利最优 f*）</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/BackendEngineerAgent">xhqing/BackendEngineerAgent</a><br/>后端开发工程师</td>
-    <td>🔨 <b>Anvil</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/CC-BRIDGE">xhqing/CC-BRIDGE</a> —— Claude Code 上游桥接框架（Node.js）</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/NeuralCoreAgent">xhqing/NeuralCoreAgent</a><br/>AI 算法工程师</td>
-    <td>🧠 <b>Ada</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/AgentCortex">xhqing/AgentCortex</a> —— 深度推理引擎规则集（Infinite / Rapid / Incisive）<br/>🌐 <a href="https://github.com/xhqing/ToolCallingRules">xhqing/ToolCallingRules</a> —— LLM 工具调用规则集（22 条规则 / 7 类，注入 system prompt 以减少 function calling 的参数格式错误与不安全重试）</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/xhqing/apply-agent">xhqing/apply-agent</a><br/>投递转化率优化师</td>
     <td>🎯 <b>Hopkins</b></td>
     <td>macmini&amp;macbook</td>
@@ -88,7 +76,7 @@
 - **🥂 Gatsby（社媒运营官）—— 直属用户，不属任何小组**。运营用户自己的微信社群「AI前沿跨界交流群」：理念、群规、话题日历、复盘由智能体出，用户引导、执行。
 - **🎯 Hopkins（投递转化率优化师）—— 直属用户，不属任何小组。**专门负责工作接单全链路：找单找岗、投递材料工程（标书 + 简历 + 打招呼话术）、漏斗追踪（投递 → 回应 → 沟通 / 面试 → 成单 / offer）、报价与薪资测试，让投出去的申请更多转化成单与 offer。
 - **📈 投资与交易小组** —— **Mark** 开发并回测量化策略；**Victor** 是日内交易员。
-- **🧰 基础设施小组** —— **Anvil** 负责后端开发；**Atlas** 负责全栈项目（含代理工具链）及其名下子项目的测试与回归防护网；**Ada** 负责 AI Agent 算法与推理引擎。
+- **🧰 基础设施小组** —— **Atlas** 负责全栈项目（含代理工具链）及其名下子项目的测试与回归防护网。
 
 ---
 
@@ -96,11 +84,10 @@
 
 有意思的不是名册本身，而是 agent 之间的运转机制：
 
-- **🧰 共享能力层。** 全员运行所依赖的能力——全局 skills、rules——只存单一权威源，以开源镜像作为分发出口。这项工作原先由一位 agent（Prometheus）承担；2026-11-05 起该角色注销、项目降级为 Kit 名下的普通项目（2026-11-11 更名为 **agents-infra**），镜像改由脚本单向生成并发布。一处修复落地，涟漪扩散到全部 8 个 agent。
-- **🧠 推理引擎作为基础设施。** 专用的推理引擎规则（Infinite / Rapid / Incisive，由 Ada 维护）加上评测体系，托底每一个 agent 的思考——推理深度被当作共享基础设施对待，而不是各 agent 各自即兴。
+- **🧰 共享能力层。** 全员运行所依赖的能力——全局 skills、rules——只存单一权威源，以开源镜像作为分发出口。这项工作原先由一位 agent（Prometheus）承担；2026-11-05 起该角色注销、项目降级为 Kit 名下的普通项目（2026-11-11 更名为 **agents-infra**），镜像改由脚本单向生成并发布。一处修复落地，涟漪扩散到全部 6 个 agent。
 - **🐞 测试与实现分离的质量门禁。** 测试用例的定义权归 **Atlas**（dev-agent）：在子项目 worktree 上、实现开工前写出，Worker 对测试只读、不得改动；合并裁决权仍归 CI——实现方不能为了让代码通过而改动用例，「改 A 坏 B」在合并前被拦下，而不是合并后。这套严格的测试开发分离只在 Atlas 名下需要复杂软件开发的子项目上执行，其它项目不涉及。
 
-**数字一览：** 8 个专岗 Agent · 2 个业务小组 · 3 位直属成员 · 200+ 公开仓库。
+**数字一览：** 6 个专岗 Agent · 2 个业务小组 · 3 位直属成员 · 200+ 公开仓库。
 
 ---
 

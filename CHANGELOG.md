@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册再移除 BackendEngineerAgent 与 NeuralCoreAgent，2026-12-10）
+
+- **为什么改**：用户 2026-12-10 第二批决定把 Anvil（BackendEngineerAgent）与 Ada（NeuralCoreAgent）从全局注册表移除，名下子项目 CC-BRIDGE / AgentCortex / ToolCallingRules 一并解绑；名册按「同批双语同步」规矩跟进。
+- **改了什么**：双语 `README.md` / `README_cn.md` 名册删除这两行（含三个子项目链接）；正文「基础设施小组」只剩 Atlas，删除「推理引擎作为基础设施」机制说明，agent 总数由 8 改为 6。
+- **影响**：仅名册与团队介绍，不涉及版本号或代码。
+
 ### 变更（名册移除销售流水线与 LegalAgent，2026-12-10）
 
 - **为什么改**：用户 2026-12-10 决定把 LegalAgent（Justin）与数字产品销售流水线六个 agent（ProductStrategistAgent / ProductProducerAgent / SiteBuilderAgent / GrowthMarketerAgent / DigiVendAgent / DataAnalystAgent）全部从全局注册表移除，名册按「同批双语同步」规矩跟进。

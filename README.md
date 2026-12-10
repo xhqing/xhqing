@@ -23,7 +23,7 @@
 
 An OPC (one-person company): I personally run the whole agent organization — every member except me is an AI Agent.
 
-**The full roster** (CEO → three direct reports + two squads · 8 specialized agents) — every member with their project repo, persona name, host machine, and subprojects:
+**The full roster** (CEO → three direct reports + two squads · 6 specialized agents) — every member with their project repo, persona name, host machine, and subprojects:
 
 <table>
   <tr>
@@ -63,18 +63,6 @@ An OPC (one-person company): I personally run the whole agent organization — e
     <td>🌐 <a href="https://github.com/xhqing/TradingProofs">xhqing/TradingProofs</a> — machine-checked Lean 4 + Mathlib proofs for fixed-fraction trading math (compounding growth, strong law, Kelly optimal f*)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/BackendEngineerAgent">xhqing/BackendEngineerAgent</a><br/>Backend Engineer</td>
-    <td>🔨 <b>Anvil</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/CC-BRIDGE">xhqing/CC-BRIDGE</a> — Claude Code upstream bridge framework (Node.js)</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/xhqing/NeuralCoreAgent">xhqing/NeuralCoreAgent</a><br/>AI Algorithm Engineer</td>
-    <td>🧠 <b>Ada</b></td>
-    <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/AgentCortex">xhqing/AgentCortex</a> — deep-reasoning engine rules (Infinite / Rapid / Incisive)<br/>🌐 <a href="https://github.com/xhqing/ToolCallingRules">xhqing/ToolCallingRules</a> — LLM tool-calling ruleset (22 rules / 7 categories) injected into system prompts to cut function-calling argument errors and unsafe retries</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/xhqing/apply-agent">xhqing/apply-agent</a><br/>Apply Optimizer</td>
     <td>🎯 <b>Hopkins</b></td>
     <td>macmini&amp;macbook</td>
@@ -88,7 +76,7 @@ The team is organized into two squads by domain, with three direct reports outsi
 - **🥂 Gatsby (Social Media Manager) — direct report, not in any squad.** Runs the owner's own WeChat community "AI前沿跨界交流群" (an AI-frontier, cross-industry exchange group): ideas, rules, topic calendars and retrospectives come from the agent; the owner guides and executes.
 - **🎯 Hopkins (Apply Optimizer) — direct report, not in any squad.** Owns the full work-intake loop: gig & job hunting, application engineering (proposals & résumés), funnel tracking (application → reply → talk / interview → win / offer), pricing & salary tests — making the applications convert.
 - **📈 Investing & trading squad** — **Mark** develops and backtests quant strategies; **Victor** is the day trader.
-- **🧰 Infrastructure squad** — **Anvil** handles backend development; **Atlas** handles full-stack projects (including the proxy toolchain) plus the testing and regression safety nets of its own subprojects; **Ada** covers AI Agent algorithms and reasoning engines.
+- **🧰 Infrastructure squad** — **Atlas** handles full-stack projects (including the proxy toolchain) plus the testing and regression safety nets of its own subprojects.
 
 ---
 
@@ -96,11 +84,10 @@ The team is organized into two squads by domain, with three direct reports outsi
 
 The interesting part is not the roster — it's the machinery between the agents:
 
-- **🧰 Shared capability layer.** The capabilities every agent runs on — global skills and rules — live in a single authoritative source, with an open-source mirror as the distribution channel. This used to be an agent's job (Prometheus); since 2026-11-05 that role is retired and the project is a plain project under Kit — **agents-infra** — whose mirror is generated and published one-way by a script. A fix lands once and ripples to all 8 agents.
-- **🧠 Reasoning as infrastructure.** Specialized reasoning-engine rules (Infinite / Rapid / Incisive, by Ada) plus an evaluation system sit under every agent's thinking — reasoning depth is treated as shared infrastructure, not per-agent improvisation.
+- **🧰 Shared capability layer.** The capabilities every agent runs on — global skills and rules — live in a single authoritative source, with an open-source mirror as the distribution channel. This used to be an agent's job (Prometheus); since 2026-11-05 that role is retired and the project is a plain project under Kit — **agents-infra** — whose mirror is generated and published one-way by a script. A fix lands once and ripples to all 6 agents.
 - **🐞 Quality gates with test/implementation separation.** Test-case definition sits with **Atlas** (dev-agent): cases are written on the subproject worktree before implementation starts, and Workers treat them as read-only; CI still holds the final say — implementers can't bend test cases to fit their code, and "fix A, break B" gets stopped before merge, not after. This strict separation applies only to Atlas's own subprojects that involve complex software work; other projects are out of scope.
 
-**By the numbers:** 8 specialized agents · 2 business squads · 3 direct reports · 200+ public repositories.
+**By the numbers:** 6 specialized agents · 2 business squads · 3 direct reports · 200+ public repositories.
 
 ---
 
