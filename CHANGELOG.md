@@ -1,5 +1,11 @@
 # Changelog
 
+### 变更（名册新增 hl-review，2026-12-10）
+
+- **为什么改**：Mark（quant-agent）新登记私有子项目 `hl-review`——`hyperliquid-research-trial` 的独立 code-review 副本仓（2026-12-10 由 `hl-mirror` 改名；copy 出来的独立仓库，非镜像、不跟随源仓库同步，冻结的源仓库不受影响），按「名册与注册表同批同步」规矩跟进。
+- **改了什么**：双语 `README.md` / `README_cn.md` 的 quant-agent 行里加 `xhqing/hl-review`（🔒 私有项目、只写仓库名与链接，不介绍内容）。
+- **影响**：仅名册条目，不涉及版本号或代码。
+
 ### 变更（名册移除退役 VSCode 相关项目，2026-12-09）
 
 - **为什么改**：用户 2026-12-09 决定把这 4 个与 VSCode 相关的项目从全局注册表移除，名册需按「同批双语同步」规矩跟进。
