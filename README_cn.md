@@ -10,9 +10,9 @@
 
 🇭🇰 **香港** &nbsp;·&nbsp; 🐍 **Pythonista** &nbsp;·&nbsp; ❤️ **开源与极客精神**
 
-<a href="https://github.com/xhqing?tab=followers"><img src="https://img.shields.io/github/followers/xhqing?label=Follow&style=social" alt="followers" /></a>
+<a href="https://github.com/carboncmdr?tab=followers"><img src="https://img.shields.io/github/followers/carboncmdr?label=Follow&style=social" alt="followers" /></a>
 &nbsp;
-<a href="https://github.com/sponsors/xhqing"><img src="https://img.shields.io/badge/💝-Sponsor%20Me-ff69b4?style=flat-square&logo=github-sponsors" alt="Sponsor" /></a>
+<a href="https://github.com/sponsors/carboncmdr"><img src="https://img.shields.io/badge/💝-Sponsor%20Me-ff69b4?style=flat-square&logo=github-sponsors" alt="Sponsor" /></a>
 &nbsp;
 
 </div>
@@ -33,37 +33,37 @@
     <th>负责的子项目（🌐 公开 · 🔒 私有）</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/dev-agent">xhqing/dev-agent</a><br/>全栈开发工程师</td>
+    <td><a href="https://github.com/carboncmdr/dev-agent">carboncmdr/dev-agent</a><br/>全栈开发工程师</td>
     <td>🗺️ <b>Atlas</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/pi-harness">xhqing/pi-harness</a> —— Pi agent harness 独立分叉仓库：coding agent CLI / agent 运行时 / 统一多供应商 LLM API / TUI 组件库（TypeScript monorepo）<br/>🌐 <a href="https://github.com/xhqing/ghostty">xhqing/ghostty</a> —— Ghostty 终端独立分叉仓库：v1.3.1 基线 +「Cmd+V 粘贴剪贴板图片为路径」补丁，GitHub Actions 云构建<br/>🌐 <a href="https://github.com/xhqing/cmux">xhqing/cmux</a> —— cmux 终端（基于 Ghostty 的 macOS 终端、面向 AI coding agents）的独立分叉仓库：以上游 release tag 为基线，叠加我们自己的关闭确认行为，随上游 tag 持续同步<br/>🌐 <a href="https://github.com/xhqing/turn-diff">xhqing/turn-diff</a> —— 看「这一轮 AI 改了什么」的 pi 扩展 + 命令行：每轮记 git 基线、轮次结束算增量（会话里 `/turn-diff`、终端里 `turn-diff`），纯 git<br/>🌐 <a href="https://github.com/xhqing/XPilot">xhqing/XPilot</a> —— Xray-core 节点管理 CLI（Python）<br/>🌐 <a href="https://github.com/xhqing/herdr-core">xhqing/herdr-core</a> —— 面向编码 agent 的持久终端运行时 hc：支持 attach/detach、跨机访问与 agent 编排（我们 fork 自 herdrdev/herdr-core）</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/pi-harness">carboncmdr/pi-harness</a> —— Pi agent harness 独立分叉仓库：coding agent CLI / agent 运行时 / 统一多供应商 LLM API / TUI 组件库（TypeScript monorepo）<br/>🌐 <a href="https://github.com/carboncmdr/ghostty">carboncmdr/ghostty</a> —— Ghostty 终端独立分叉仓库：v1.3.1 基线 +「Cmd+V 粘贴剪贴板图片为路径」补丁，GitHub Actions 云构建<br/>🌐 <a href="https://github.com/carboncmdr/cmux">carboncmdr/cmux</a> —— cmux 终端（基于 Ghostty 的 macOS 终端、面向 AI coding agents）的独立分叉仓库：以上游 release tag 为基线，叠加我们自己的关闭确认行为，随上游 tag 持续同步<br/>🌐 <a href="https://github.com/carboncmdr/turn-diff">carboncmdr/turn-diff</a> —— 看「这一轮 AI 改了什么」的 pi 扩展 + 命令行：每轮记 git 基线、轮次结束算增量（会话里 `/turn-diff`、终端里 `turn-diff`），纯 git<br/>🌐 <a href="https://github.com/carboncmdr/XPilot">carboncmdr/XPilot</a> —— Xray-core 节点管理 CLI（Python）<br/>🌐 <a href="https://github.com/carboncmdr/herdr-core">carboncmdr/herdr-core</a> —— 面向编码 agent 的持久终端运行时 hc：支持 attach/detach、跨机访问与 agent 编排（我们 fork 自 herdrdev/herdr-core）</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/quant-agent">xhqing/quant-agent</a><br/>量化策略师</td>
+    <td><a href="https://github.com/carboncmdr/quant-agent">carboncmdr/quant-agent</a><br/>量化策略师</td>
     <td>📐 <b>Mark</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/Intraday">xhqing/Intraday</a> —— 日内尺度策略研究（订单流 mbo 特征、分钟级 ML 信号、walk-forward 验证、执行口径模拟）<br/>🌐 <a href="https://github.com/xhqing/Swing">xhqing/Swing</a> —— 日 K 趋势跟随策略（美股大盘股，文档完整、经 20 年数据回测验证）<br/>🌐 <a href="https://github.com/xhqing/gridtrader">xhqing/gridtrader</a> —— 网格交易策略开发与回测工具（Python / backtrader）<br/>🔒 <a href="https://github.com/xhqing/NewsScoreStudy">xhqing/NewsScoreStudy</a><br/>🔒 <a href="https://github.com/xhqing/hyperliquid-research-trial">xhqing/hyperliquid-research-trial</a><br/>🔒 <a href="https://github.com/xhqing/hl-review">xhqing/hl-review</a><br/>🔒 <a href="https://github.com/xhqing/market-data-backup">xhqing/market-data-backup</a></td>
+    <td>🌐 <a href="https://github.com/carboncmdr/Intraday">carboncmdr/Intraday</a> —— 日内尺度策略研究（订单流 mbo 特征、分钟级 ML 信号、walk-forward 验证、执行口径模拟）<br/>🌐 <a href="https://github.com/carboncmdr/Swing">carboncmdr/Swing</a> —— 日 K 趋势跟随策略（美股大盘股，文档完整、经 20 年数据回测验证）<br/>🌐 <a href="https://github.com/carboncmdr/gridtrader">carboncmdr/gridtrader</a> —— 网格交易策略开发与回测工具（Python / backtrader）<br/>🔒 <a href="https://github.com/carboncmdr/NewsScoreStudy">carboncmdr/NewsScoreStudy</a><br/>🔒 <a href="https://github.com/carboncmdr/hyperliquid-research-trial">carboncmdr/hyperliquid-research-trial</a><br/>🔒 <a href="https://github.com/carboncmdr/hl-review">carboncmdr/hl-review</a><br/>🔒 <a href="https://github.com/carboncmdr/market-data-backup">carboncmdr/market-data-backup</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/assistant-agent">xhqing/assistant-agent</a><br/>总经理助理</td>
+    <td><a href="https://github.com/carboncmdr/assistant-agent">carboncmdr/assistant-agent</a><br/>总经理助理</td>
     <td>👩‍💼 <b>Kit</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/xhqing">xhqing/xhqing</a> —— 本个人主页仓库<br/>🌐 <a href="https://github.com/xhqing/ark-key-pool">xhqing/ark-key-pool</a> —— pi 的火山方舟（Agent Plan）多 Key 池扩展：额度耗尽 / Key 失效时自动切到下一个，冷却状态跨进程共享<br/>🌐 <a href="https://github.com/xhqing/macmini-tmux">xhqing/macmini-tmux</a> —— 一条命令连上 Mac mini 的 tmux：会话名自动编号，可按名字断线重连，或直接接回最近一次用过的会话<br/>🌐 <a href="https://github.com/xhqing/agents-infra">xhqing/agents-infra</a> —— 全团队通用能力底座的开源出口：仓库里的 `pi/agent/` 逐字节镜像全局 `~/.pi/agent/`（规则 / 技能 / 扩展 / 脚本 / 文档），由本机（MacBook）单向生成并发布（名字沿革：CapabilityManagerAgent → 2026-11-05 更名 TeamToolkit → 2026-11-11 更名 agents-infra）；仓库里的 `apps/` 是 Ghostty 与 cmux 两个终端配置的镜像——agent 会话就跑在这两个终端里，权威源是 `~/.config` 下的生效文件，改完跑一次 publish 脚本刷新镜像</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr">carboncmdr/carboncmdr</a> —— 本个人主页仓库<br/>🌐 <a href="https://github.com/carboncmdr/ark-key-pool">carboncmdr/ark-key-pool</a> —— pi 的火山方舟（Agent Plan）多 Key 池扩展：额度耗尽 / Key 失效时自动切到下一个，冷却状态跨进程共享<br/>🌐 <a href="https://github.com/carboncmdr/macmini-tmux">carboncmdr/macmini-tmux</a> —— 一条命令连上 Mac mini 的 tmux：会话名自动编号，可按名字断线重连，或直接接回最近一次用过的会话<br/>🌐 <a href="https://github.com/carboncmdr/agents-infra">carboncmdr/agents-infra</a> —— 全团队通用能力底座的开源出口：仓库里的 `pi/agent/` 逐字节镜像全局 `~/.pi/agent/`（规则 / 技能 / 扩展 / 脚本 / 文档），由本机（MacBook）单向生成并发布（名字沿革：CapabilityManagerAgent → 2026-11-05 更名 TeamToolkit → 2026-11-11 更名 agents-infra）；仓库里的 `apps/` 是 Ghostty 与 cmux 两个终端配置的镜像——agent 会话就跑在这两个终端里，权威源是 `~/.config` 下的生效文件，改完跑一次 publish 脚本刷新镜像</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/social-agent">xhqing/social-agent</a><br/>社媒运营官</td>
+    <td><a href="https://github.com/carboncmdr/social-agent">carboncmdr/social-agent</a><br/>社媒运营官</td>
     <td>🥂 <b>Gatsby</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/blog">xhqing/blog</a> — 个人博客「藏经阁」，docsify 站点，线上 xhqing.github.io/blog；文章从 social-agent 的文章目录自动同步，草稿也发</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/blog">carboncmdr/blog</a> — 个人博客「藏经阁」，docsify 站点，线上 carboncmdr.github.io/blog；文章从 social-agent 的文章目录自动同步，草稿也发</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/trading-agent">xhqing/trading-agent</a><br/>日内交易员</td>
+    <td><a href="https://github.com/carboncmdr/trading-agent">carboncmdr/trading-agent</a><br/>日内交易员</td>
     <td>📈 <b>Victor</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/TradingProofs">xhqing/TradingProofs</a> —— 交易数学的 Lean 4 + Mathlib 机器可验证证明（固定比例下注的累计增长率 / 强数定律 / 凯利最优 f*）</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/TradingProofs">carboncmdr/TradingProofs</a> —— 交易数学的 Lean 4 + Mathlib 机器可验证证明（固定比例下注的累计增长率 / 强数定律 / 凯利最优 f*）</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/apply-agent">xhqing/apply-agent</a><br/>投递转化率优化师</td>
+    <td><a href="https://github.com/carboncmdr/apply-agent">carboncmdr/apply-agent</a><br/>投递转化率优化师</td>
     <td>🎯 <b>Hopkins</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
@@ -115,7 +115,7 @@
 
 <div align="center">
 
-<a href="https://github.com/xhqing"><img src="https://img.shields.io/badge/GitHub-xhqing-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+<a href="https://github.com/carboncmdr"><img src="https://img.shields.io/badge/GitHub-carboncmdr-181717?style=flat-square&logo=github" alt="GitHub" /></a>
 &nbsp;
 <img src="https://img.shields.io/badge/WeChat%20ID-xhqingxhqing-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat ID" />
 &nbsp;
@@ -132,8 +132,8 @@
 如果我的开源工作帮到了你，欢迎赞助——这让我有动力持续创造更多更优质的 AI Agent 或其它 Project。
 
 <p align="center">
-  <a href="https://github.com/sponsors/xhqing">
-    <img src="https://img.shields.io/badge/💝%20Become%20a%20Sponsor-xhqing-ff69b4?style=for-the-badge&logo=github-sponsors" alt="Sponsor" />
+  <a href="https://github.com/sponsors/carboncmdr">
+    <img src="https://img.shields.io/badge/💝%20Become%20a%20Sponsor-carboncmdr-ff69b4?style=for-the-badge&logo=github-sponsors" alt="Sponsor" />
   </a>
 </p>
 
