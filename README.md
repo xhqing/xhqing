@@ -10,9 +10,9 @@
 
 🇭🇰 **Hong Kong** &nbsp;·&nbsp; 🐍 **Pythonista** &nbsp;·&nbsp; ❤️ **Open Source & Geek mindset**
 
-<a href="https://github.com/xhqing?tab=followers"><img src="https://img.shields.io/github/followers/xhqing?label=Follow&style=social" alt="followers" /></a>
+<a href="https://github.com/carboncmdr?tab=followers"><img src="https://img.shields.io/github/followers/carboncmdr?label=Follow&style=social" alt="followers" /></a>
 &nbsp;
-<a href="https://github.com/sponsors/xhqing"><img src="https://img.shields.io/badge/💝-Sponsor%20Me-ff69b4?style=flat-square&logo=github-sponsors" alt="Sponsor" /></a>
+<a href="https://github.com/sponsors/carboncmdr"><img src="https://img.shields.io/badge/💝-Sponsor%20Me-ff69b4?style=flat-square&logo=github-sponsors" alt="Sponsor" /></a>
 &nbsp;
 
 </div>
@@ -33,37 +33,37 @@ An OPC (one-person company): I personally run the whole agent organization — e
     <th>Subprojects (🌐 public · 🔒 private)</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/dev-agent">xhqing/dev-agent</a><br/>Full-stack Engineer</td>
+    <td><a href="https://github.com/carboncmdr/dev-agent">carboncmdr/dev-agent</a><br/>Full-stack Engineer</td>
     <td>🗺️ <b>Atlas</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/pi-harness">xhqing/pi-harness</a> — independent fork of the Pi agent harness: coding-agent CLI, agent runtime, unified multi-provider LLM API, TUI components (TypeScript monorepo)<br/>🌐 <a href="https://github.com/xhqing/ghostty">xhqing/ghostty</a> — independent fork of the Ghostty terminal: v1.3.1 baseline + clipboard-image-paste patch, cloud-built via GitHub Actions<br/>🌐 <a href="https://github.com/xhqing/cmux">xhqing/cmux</a> — independent fork of the cmux terminal (Ghostty-based macOS terminal for AI coding agents): upstream release tag as the baseline plus our own close-confirmation behaviour, kept in sync with upstream tags<br/>🌐 <a href="https://github.com/xhqing/turn-diff">xhqing/turn-diff</a> — per-turn git diff for pi: records a baseline each turn, reports what that turn changed (`/turn-diff` in a session, `turn-diff` in a terminal), pure git<br/>🌐 <a href="https://github.com/xhqing/XPilot">xhqing/XPilot</a> — Xray-core proxy-node manager CLI (Python)<br/>🌐 <a href="https://github.com/xhqing/herdr-core">xhqing/herdr-core</a> — persistent terminal runtime for coding agents (hc): attach/detach, cross-machine access and agent orchestration (our fork of herdrdev/herdr-core)</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/pi-harness">carboncmdr/pi-harness</a> — independent fork of the Pi agent harness: coding-agent CLI, agent runtime, unified multi-provider LLM API, TUI components (TypeScript monorepo)<br/>🌐 <a href="https://github.com/carboncmdr/ghostty">carboncmdr/ghostty</a> — independent fork of the Ghostty terminal: v1.3.1 baseline + clipboard-image-paste patch, cloud-built via GitHub Actions<br/>🌐 <a href="https://github.com/carboncmdr/cmux">carboncmdr/cmux</a> — independent fork of the cmux terminal (Ghostty-based macOS terminal for AI coding agents): upstream release tag as the baseline plus our own close-confirmation behaviour, kept in sync with upstream tags<br/>🌐 <a href="https://github.com/carboncmdr/turn-diff">carboncmdr/turn-diff</a> — per-turn git diff for pi: records a baseline each turn, reports what that turn changed (`/turn-diff` in a session, `turn-diff` in a terminal), pure git<br/>🌐 <a href="https://github.com/carboncmdr/XPilot">carboncmdr/XPilot</a> — Xray-core proxy-node manager CLI (Python)<br/>🌐 <a href="https://github.com/carboncmdr/herdr-core">carboncmdr/herdr-core</a> — persistent terminal runtime for coding agents (hc): attach/detach, cross-machine access and agent orchestration (our fork of herdrdev/herdr-core)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/quant-agent">xhqing/quant-agent</a><br/>Quant Strategist</td>
+    <td><a href="https://github.com/carboncmdr/quant-agent">carboncmdr/quant-agent</a><br/>Quant Strategist</td>
     <td>📐 <b>Mark</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/Intraday">xhqing/Intraday</a> — intraday-scale strategy research: order-flow (mbo) features, minute-level ML signals, walk-forward validation, execution-basis simulation<br/>🌐 <a href="https://github.com/xhqing/Swing">xhqing/Swing</a> — day-K trend-following for US large caps, fully documented and backtest-validated on 20 years of data<br/>🌐 <a href="https://github.com/xhqing/gridtrader">xhqing/gridtrader</a> — grid-trading strategy development &amp; backtesting tool (Python / backtrader)<br/>🔒 <a href="https://github.com/xhqing/NewsScoreStudy">xhqing/NewsScoreStudy</a><br/>🔒 <a href="https://github.com/xhqing/hyperliquid-research-trial">xhqing/hyperliquid-research-trial</a><br/>🔒 <a href="https://github.com/xhqing/hl-review">xhqing/hl-review</a><br/>🔒 <a href="https://github.com/xhqing/market-data-backup">xhqing/market-data-backup</a></td>
+    <td>🌐 <a href="https://github.com/carboncmdr/Intraday">carboncmdr/Intraday</a> — intraday-scale strategy research: order-flow (mbo) features, minute-level ML signals, walk-forward validation, execution-basis simulation<br/>🌐 <a href="https://github.com/carboncmdr/Swing">carboncmdr/Swing</a> — day-K trend-following for US large caps, fully documented and backtest-validated on 20 years of data<br/>🌐 <a href="https://github.com/carboncmdr/gridtrader">carboncmdr/gridtrader</a> — grid-trading strategy development &amp; backtesting tool (Python / backtrader)<br/>🔒 <a href="https://github.com/carboncmdr/NewsScoreStudy">carboncmdr/NewsScoreStudy</a><br/>🔒 <a href="https://github.com/carboncmdr/hyperliquid-research-trial">carboncmdr/hyperliquid-research-trial</a><br/>🔒 <a href="https://github.com/carboncmdr/hl-review">carboncmdr/hl-review</a><br/>🔒 <a href="https://github.com/carboncmdr/market-data-backup">carboncmdr/market-data-backup</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/assistant-agent">xhqing/assistant-agent</a><br/>Executive Assistant</td>
+    <td><a href="https://github.com/carboncmdr/assistant-agent">carboncmdr/assistant-agent</a><br/>Executive Assistant</td>
     <td>👩‍💼 <b>Kit</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/xhqing">xhqing/xhqing</a> — this profile repository<br/>🌐 <a href="https://github.com/xhqing/ark-key-pool">xhqing/ark-key-pool</a> — pi extension that keeps a pool of Volcano Ark (Agent Plan) API keys and switches to the next one automatically when quota or validity runs out (cooldown shared across processes)<br/>🌐 <a href="https://github.com/xhqing/macmini-tmux">xhqing/macmini-tmux</a> — one command to reach tmux on the Mac mini: session names are numbered automatically, reconnect by name, or attach to the most recent session<br/>🌐 <a href="https://github.com/xhqing/agents-infra">xhqing/agents-infra</a> — the open-source distribution of the infrastructure every agent runs on: its `pi/agent/` directory mirrors the global `~/.pi/agent/` (rules, skills, extensions, scripts, docs) byte for byte, published one-way from the authoring MacBook (name history: CapabilityManagerAgent → TeamToolkit on 2026-11-05 → agents-infra on 2026-11-11); its `apps/` directory mirrors the configs of the terminal apps the agents themselves run in (ghostty, cmux) — the live files under `~/.config` are authoritative, and one publish script refreshes the mirror</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/carboncmdr">carboncmdr/carboncmdr</a> — this profile repository<br/>🌐 <a href="https://github.com/carboncmdr/ark-key-pool">carboncmdr/ark-key-pool</a> — pi extension that keeps a pool of Volcano Ark (Agent Plan) API keys and switches to the next one automatically when quota or validity runs out (cooldown shared across processes)<br/>🌐 <a href="https://github.com/carboncmdr/macmini-tmux">carboncmdr/macmini-tmux</a> — one command to reach tmux on the Mac mini: session names are numbered automatically, reconnect by name, or attach to the most recent session<br/>🌐 <a href="https://github.com/carboncmdr/agents-infra">carboncmdr/agents-infra</a> — the open-source distribution of the infrastructure every agent runs on: its `pi/agent/` directory mirrors the global `~/.pi/agent/` (rules, skills, extensions, scripts, docs) byte for byte, published one-way from the authoring MacBook (name history: CapabilityManagerAgent → TeamToolkit on 2026-11-05 → agents-infra on 2026-11-11); its `apps/` directory mirrors the configs of the terminal apps the agents themselves run in (ghostty, cmux) — the live files under `~/.config` are authoritative, and one publish script refreshes the mirror</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/social-agent">xhqing/social-agent</a><br/>Social Media Manager</td>
+    <td><a href="https://github.com/carboncmdr/social-agent">carboncmdr/social-agent</a><br/>Social Media Manager</td>
     <td>🥂 <b>Gatsby</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/blog">xhqing/blog</a> — personal blog "藏经阁", a docsify site published at xhqing.github.io/blog; articles sync automatically from the social-agent article folder, drafts included</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/blog">carboncmdr/blog</a> — personal blog "藏经阁", a docsify site published at carboncmdr.github.io/blog; articles sync automatically from the social-agent article folder, drafts included</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/trading-agent">xhqing/trading-agent</a><br/>Day Trader</td>
+    <td><a href="https://github.com/carboncmdr/trading-agent">carboncmdr/trading-agent</a><br/>Day Trader</td>
     <td>📈 <b>Victor</b></td>
     <td>macmini&amp;macbook</td>
-    <td>🌐 <a href="https://github.com/xhqing/TradingProofs">xhqing/TradingProofs</a> — machine-checked Lean 4 + Mathlib proofs for fixed-fraction trading math (compounding growth, strong law, Kelly optimal f*)</td>
+    <td>🌐 <a href="https://github.com/carboncmdr/TradingProofs">carboncmdr/TradingProofs</a> — machine-checked Lean 4 + Mathlib proofs for fixed-fraction trading math (compounding growth, strong law, Kelly optimal f*)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/xhqing/apply-agent">xhqing/apply-agent</a><br/>Apply Optimizer</td>
+    <td><a href="https://github.com/carboncmdr/apply-agent">carboncmdr/apply-agent</a><br/>Apply Optimizer</td>
     <td>🎯 <b>Hopkins</b></td>
     <td>macmini&amp;macbook</td>
     <td>—</td>
@@ -115,7 +115,7 @@ The interesting part is not the roster — it's the machinery between the agents
 
 <div align="center">
 
-<a href="https://github.com/xhqing"><img src="https://img.shields.io/badge/GitHub-xhqing-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+<a href="https://github.com/carboncmdr"><img src="https://img.shields.io/badge/GitHub-carboncmdr-181717?style=flat-square&logo=github" alt="GitHub" /></a>
 &nbsp;
 <img src="https://img.shields.io/badge/WeChat%20ID-xhqingxhqing-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat ID" />
 &nbsp;
@@ -132,8 +132,8 @@ The interesting part is not the roster — it's the machinery between the agents
 If my open-source work helps you, consider sponsoring — this keeps me motivated to keep creating more and better AI Agents and other Projects.
 
 <p align="center">
-  <a href="https://github.com/sponsors/xhqing">
-    <img src="https://img.shields.io/badge/💝%20Become%20a%20Sponsor-xhqing-ff69b4?style=for-the-badge&logo=github-sponsors" alt="Sponsor" />
+  <a href="https://github.com/sponsors/carboncmdr">
+    <img src="https://img.shields.io/badge/💝%20Become%20a%20Sponsor-carboncmdr-ff69b4?style=for-the-badge&logo=github-sponsors" alt="Sponsor" />
   </a>
 </p>
 
